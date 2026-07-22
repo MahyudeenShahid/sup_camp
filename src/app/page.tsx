@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import RoutePath from "@/components/RoutePath";
 import ToursBento from "@/components/ToursBento";
 import Equipment from "@/components/Equipment";
+import Marquee from "@/components/Marquee";
 import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
 import Booking from "@/components/Booking";
@@ -16,6 +17,7 @@ export default function Home() {
       <RoutePath />
       <ToursBento />
       <Equipment />
+      <Marquee />
       <Testimonials />
       <FAQ />
       <Booking />

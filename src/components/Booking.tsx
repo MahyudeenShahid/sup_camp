@@ -5,6 +5,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowUpRight } from "lucide-react";
+import MagneticButton from "./MagneticButton";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -83,13 +84,15 @@ export default function Booking() {
               </div>
             </div>
 
-            <button className="mt-8 relative group/btn flex items-center justify-between w-full rounded-full bg-espresso-900 text-cream-50 px-8 py-4 overflow-hidden">
-              <span className="relative z-10 font-bold tracking-[0.2em] uppercase text-sm">Send Request</span>
-              <div className="relative z-10 w-8 h-8 rounded-full bg-cream-50/10 flex items-center justify-center group-hover/btn:bg-cream-50 transition-colors duration-500">
-                <ArrowUpRight className="w-4 h-4 text-cream-50 group-hover/btn:text-espresso-900 transition-colors duration-500" />
-              </div>
-              <div className="absolute inset-0 bg-espresso-950 scale-x-0 group-hover/btn:scale-x-100 origin-left transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)]"></div>
-            </button>
+            <MagneticButton className="mt-8 w-full block">
+              <button className="relative group/btn flex items-center justify-between w-full rounded-full bg-espresso-900 text-cream-50 px-8 py-4 overflow-hidden">
+                <span className="relative z-10 font-bold tracking-[0.2em] uppercase text-sm">Send Request</span>
+                <div className="relative z-10 w-8 h-8 rounded-full bg-cream-50/10 flex items-center justify-center group-hover/btn:bg-cream-50 transition-colors duration-500">
+                  <ArrowUpRight className="w-4 h-4 text-cream-50 group-hover/btn:text-espresso-900 transition-colors duration-500" />
+                </div>
+                <div className="absolute inset-0 bg-espresso-950 scale-x-0 group-hover/btn:scale-x-100 origin-left transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)]"></div>
+              </button>
+            </MagneticButton>
           </div>
         </form>
 
