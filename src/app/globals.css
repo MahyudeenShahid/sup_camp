@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+body {
+  /* Editorial luxury texture base */
+  background-color: #FDFBF7; /* cream-50 */
+  color: #1A1814; /* espresso-900 */
+}
+
+/* Custom transitions as required by high-end-visual-design skill */
+.transition-haptic {
+  transition-property: all;
+  transition-duration: 700ms;
+  transition-timing-function: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* Double Bezel Architecture Base */
+.bezel-outer {
+  @apply bg-espresso-900/5 ring-1 ring-espresso-900/5 p-2 rounded-[2rem];
+}
+
+.bezel-inner {
+  @apply bg-cream-50 shadow-[inset_0_1px_1px_rgba(255,255,255,1)] rounded-[calc(2rem-0.5rem)];
+}
