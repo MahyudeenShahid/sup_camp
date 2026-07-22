@@ -64,7 +64,7 @@ export default function Equipment() {
         <div className="w-full md:w-1/2 relative h-[60vh] md:h-[80vh]">
           <img 
             ref={boardRef}
-            src="https://images.unsplash.com/photo-1595133668744-2c67d34190b2?q=80&w=1400&auto=format&fit=crop" 
+            src="https://picsum.photos/id/1021/1400/1800" 
             alt="SUP Board" 
             className="w-full h-full object-cover rounded-3xl shadow-2xl"
           />

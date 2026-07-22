@@ -72,7 +72,7 @@ export default function RoutePath() {
           <div 
             className="w-full aspect-video md:aspect-[4/3] bg-cover bg-center mb-8 relative"
             style={{ 
-              backgroundImage: "url('https://images.unsplash.com/photo-1544332578-8386348c3b0d?q=80&w=1200&auto=format&fit=crop')",
+              backgroundImage: "url('https://picsum.photos/id/1015/1200/900')",
               clipPath: rippedClipPath
             }}
           />
@@ -99,7 +99,7 @@ export default function RoutePath() {
             <div 
               className="w-full aspect-video md:aspect-[4/3] bg-cover bg-center"
               style={{ 
-                backgroundImage: "url('https://images.unsplash.com/photo-1506546371569-8e658bb2bd20?q=80&w=1200&auto=format&fit=crop')",
+                backgroundImage: "url('https://picsum.photos/id/1016/1200/900')",
                 clipPath: rippedClipPath
               }}
             />

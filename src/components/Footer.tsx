@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
-    <footer className="relative z-0 bg-espresso-950 text-cream-50 pt-32 pb-8 px-6 md:px-12 w-full flex flex-col justify-end sticky bottom-0 h-screen -mt-[100vh]">
-      <div className="w-full flex flex-col justify-end max-w-[1400px] mx-auto h-full pt-48">
+    <footer className="relative z-30 bg-espresso-950 text-cream-50 pt-32 pb-8 px-6 md:px-12 w-full flex flex-col justify-end">
+      <div className="w-full flex flex-col justify-end max-w-[1400px] mx-auto pt-16">
         
         {/* Massive Typography */}
         <div className="w-full mb-12">

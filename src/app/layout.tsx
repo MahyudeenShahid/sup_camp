@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
-import { Inter, Editorial_New, Plus_Jakarta_Sans } from "next/font/google"; // Using generic placeholders for premium fonts
+import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+import CustomCursor from "@/components/CustomCursor";
+import Preloader from "@/components/Preloader";
 
 const sans = Plus_Jakarta_Sans({ subsets: ["latin"], variable: '--font-sans' });
 // Editorial New is a premium font, we can simulate it with a standard serif for now if not available,
@@ -10,8 +12,8 @@ import { Playfair_Display } from "next/font/google";
 const serif = Playfair_Display({ subsets: ["latin"], variable: '--font-serif' });
 
 export const metadata: Metadata = {
-  title: "SUP Boarding Kamchatka Camp",
-  description: "Join the most breathtaking SUP tours in Kamchatka.",
+  title: "SUP Camp",
+  description: "Luxury SUP Boarding Tours",
 };
 
 export default function RootLayout({
@@ -22,6 +24,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${sans.variable} ${serif.variable} font-sans bg-cream-50 text-espresso-900 antialiased`}>
+        <Preloader />
+        <CustomCursor />
         <div className="fixed inset-0 pointer-events-none z-50 opacity-[0.03] bg-[url('https://grainy-gradients.vercel.app/noise.svg')] mix-blend-multiply"></div>
         {children}
       </body>

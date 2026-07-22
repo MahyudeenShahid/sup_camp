@@ -13,21 +13,21 @@ const tours = [
   {
     title: "City Walks",
     desc: "A completely new perspective on the city. You'll see things you'd never notice walking.",
-    image: "https://images.unsplash.com/photo-1506546371569-8e658bb2bd20?q=80&w=2800&auto=format&fit=crop", 
+    image: "https://picsum.photos/id/1018/2800/1600", 
     colSpan: "col-span-1 md:col-span-8",
     rowSpan: "row-span-2",
   },
   {
     title: "Kamchatka Camp",
     desc: "10 days / 9 nights of unforgettable SUP boarding around volcanos.",
-    image: "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?q=80&w=1400&auto=format&fit=crop",
+    image: "https://picsum.photos/id/1019/1400/1400",
     colSpan: "col-span-1 md:col-span-4",
     rowSpan: "row-span-1",
   },
   {
     title: "Sunset Routes",
     desc: "Evening calm waters with glowing horizons.",
-    image: "https://images.unsplash.com/photo-1563583695276-2e9ba420d930?q=80&w=1400&auto=format&fit=crop",
+    image: "https://picsum.photos/id/1020/1400/1400",
     colSpan: "col-span-1 md:col-span-4",
     rowSpan: "row-span-1",
   }

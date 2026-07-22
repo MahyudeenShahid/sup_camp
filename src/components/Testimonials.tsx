@@ -13,29 +13,29 @@ const reviews = [
     author: "Elena M.",
     rating: 5,
     text: "The Kamchatka SUP tour was breathtaking. Best experience of my life. The guides were professional and the views were out of this world.",
-    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop",
-    tourImage: "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?q=80&w=600&auto=format&fit=crop"
+    avatar: "https://picsum.photos/id/1022/200/200",
+    tourImage: "https://picsum.photos/id/1023/600/800"
   },
   {
     author: "Dmitry K.",
     rating: 5,
     text: "First time on a SUP board, and I am hooked. The morning city walks are perfectly calm and give you a completely new perspective.",
-    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop",
-    tourImage: "https://images.unsplash.com/photo-1506546371569-8e658bb2bd20?q=80&w=600&auto=format&fit=crop"
+    avatar: "https://picsum.photos/id/1024/200/200",
+    tourImage: "https://picsum.photos/id/1025/600/800"
   },
   {
     author: "Sarah J.",
     rating: 5,
     text: "Unbelievable service and majestic scenery. The magnetic energy of the volcanos while paddling is something I will never forget.",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop",
-    tourImage: "https://images.unsplash.com/photo-1563583695276-2e9ba420d930?q=80&w=600&auto=format&fit=crop"
+    avatar: "https://picsum.photos/id/1026/200/200",
+    tourImage: "https://picsum.photos/id/1027/600/800"
   },
   {
     author: "Ivan R.",
     rating: 5,
     text: "Highly recommended. The equipment is top-notch and the instructors are incredibly patient and skilled. Will definitely book again.",
-    avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200&auto=format&fit=crop",
-    tourImage: "https://images.unsplash.com/photo-1516104862410-620ee6b2a4ba?q=80&w=600&auto=format&fit=crop"
+    avatar: "https://picsum.photos/id/1028/200/200",
+    tourImage: "https://picsum.photos/id/1029/600/800"
   }
 ];
 
