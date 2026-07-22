@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import RoutePath from "@/components/RoutePath";
 import ToursBento from "@/components/ToursBento";
 import Equipment from "@/components/Equipment";
 import Testimonials from "@/components/Testimonials";
@@ -12,6 +13,7 @@ export default function Home() {
     <main className="min-h-screen bg-cream-50 overflow-x-hidden selection:bg-espresso-900 selection:text-cream-50 relative">
       <Navbar />
       <Hero />
+      <RoutePath />
       <ToursBento />
       <Equipment />
       <Testimonials />
