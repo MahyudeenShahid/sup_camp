@@ -31,9 +31,15 @@ export default function Footer() {
             href="https://mahyudeen.netlify.app" 
             target="_blank" 
             rel="noopener noreferrer"
-            className="hover:text-cream-50 transition-colors flex items-center gap-2 group"
+            className="relative group overflow-hidden rounded-full bg-cream-50/5 border border-cream-50/10 px-6 py-3 flex items-center gap-3 hover:border-cream-50/30 transition-colors duration-500 backdrop-blur-sm"
           >
-            DESIGNED & DEVELOPED BY <span className="text-cream-50/60 group-hover:text-cream-50 transition-colors">MAHYUDEEN SHAHID</span>
+            {/* Animated background gradient */}
+            <div className="absolute inset-0 bg-gradient-to-r from-transparent via-cream-50/10 to-transparent -translate-x-[150%] group-hover:translate-x-[150%] transition-transform duration-1000 ease-in-out" />
+            
+            <div className="w-2 h-2 rounded-full bg-cream-50/50 group-hover:bg-cream-50 group-hover:animate-ping transition-colors" />
+            <span className="text-cream-50/60 group-hover:text-cream-50 transition-colors duration-300 z-10 relative flex items-center gap-2">
+              Crafted by <span className="text-cream-50 font-bold tracking-[0.25em]">Mahyudeen Shahid</span>
+            </span>
           </a>
         </div>
       </div>
