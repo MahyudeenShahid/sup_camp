@@ -46,7 +46,7 @@ export default function Hero() {
       <div 
         ref={bgRef}
         className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat w-full h-[140%]"
-        style={{ backgroundImage: `url('https://images.unsplash.com/photo-1516104862410-620ee6b2a4ba?q=80&w=2800&auto=format&fit=crop')` }}
+        style={{ backgroundImage: `url('https://picsum.photos/id/1015/2800/1600')` }}
       >
         <div className="absolute inset-0 bg-gradient-to-b from-transparent to-espresso-950/80"></div>
       </div>
