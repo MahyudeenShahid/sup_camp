@@ -38,7 +38,7 @@ export default function Footer() {
             
             <div className="w-2 h-2 rounded-full bg-cream-50/50 group-hover:bg-cream-50 group-hover:animate-ping transition-colors" />
             <span className="text-cream-50/60 group-hover:text-cream-50 transition-colors duration-300 z-10 relative flex items-center gap-2">
-              Crafted by <span className="text-cream-50 font-bold tracking-[0.25em]">Mahyudeen Shahid</span>
+              Designed & Developed by <span className="text-cream-50 font-bold tracking-[0.25em]">Mahyudeen Shahid</span>
             </span>
           </a>
         </div>
